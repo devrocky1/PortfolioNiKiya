@@ -311,7 +311,7 @@ footer ul li a{
 }
 
 @media(max-width:1280px){
-    header{
+    .navigation{
         padding: 1rem 2rem;
         gap: 2rem;
     }
@@ -334,14 +334,14 @@ footer ul li a{
 }
 
 @media(max-width:768px){
-    header{
+    .navigation{
         gap: 1rem;
         padding: 1rem 1rem;
     }
-    header .logo{
+    .navigation .logo{
         font-size: 1rem;
     }
-    header .visit-btn{
+    .navigation .visit-btn{
         display: none;
     }
     .about-container{
@@ -366,7 +366,7 @@ footer ul li a{
 }
 
 @media(max-width:600px){
-    header #menu-icon{
+    .navigation #menu-icon{
         display: block;
     }
     .nav-links{
@@ -390,11 +390,11 @@ footer ul li a{
     .nav-links.active{
         display: block;
     }
-    header{
+    .navigation{
         padding: 1rem 5rem;
         gap: 8rem;
     }
-    header .logo{
+    .navigation .logo{
         font-size: 1.5rem;
     }
     .about-container img{
