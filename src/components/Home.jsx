@@ -15,7 +15,7 @@ function Home(){
                 </div>
 
                 <div className="btn-group">
-                    <div class="btn">view</div>
+                    <div className="btn">view</div>
                     <a href="mailto:rokia.gemarino@cvsu.edu.ph">
                     <div className="btn">contact</div>
                     </a>

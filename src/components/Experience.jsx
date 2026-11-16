@@ -1,4 +1,4 @@
-import image from '../assets/image.png'
+import image2 from '../assets/image2.jpg'
 function Experience(){
    return(
         <>
@@ -39,7 +39,7 @@ function Experience(){
                 </div>
             </div>
 
-            <img src={image} alt=""/>
+            <img src={image2} alt=""/>
 
         </div>
     </section>
