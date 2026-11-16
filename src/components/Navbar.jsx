@@ -1,28 +1,34 @@
+import { useState } from 'react'
+
 function Navbar(){
+    const [menuOpen, setMenuOpen] = useState(false)
+
     return(
         <>
          <header className="navigation">
-        
+
         <a href="#" className="logo"><span>Rokia</span></a>
-        <ul className="nav-links">
-            <li>
-                <a href="#about">About</a>
-            </li>
 
+        <ul className={menuOpen ? "nav-links active" : "nav-links"}>
             <li>
-                <a href="#experience">Favorites</a>
+                <a href="#about" onClick={() => setMenuOpen(false)}>About</a>
             </li>
-
             <li>
-                <a href="#projects">Hobbies</a>
+                <a href="#experience" onClick={() => setMenuOpen(false)}>Favorites</a>
             </li>
-
             <li>
-                <a href="#contact">Contact</a>
+                <a href="#projects" onClick={() => setMenuOpen(false)}>Hobbies</a>
+            </li>
+            <li>
+                <a href="#contact" onClick={() => setMenuOpen(false)}>Contact</a>
             </li>
         </ul>
 
-        <i className="fa-solid fa-bars" id="menu-icon"></i>
+        <i
+            className="fa-solid fa-bars"
+            id="menu-icon"
+            onClick={() => setMenuOpen(!menuOpen)}
+        ></i>
 
         <a href="https://github.com/devrocky1">
         <button className="visit-btn">Visit GitHub</button>
