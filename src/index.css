@@ -433,4 +433,8 @@ footer ul li a{
     footer ul{
         gap: 1rem;
     }
+    .navigation #menu-icon{
+    display: block;
+    cursor: pointer;
+    }
 }
