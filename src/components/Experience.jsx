@@ -4,7 +4,7 @@ function Experience(){
         <>
         <section id="experience" className="experience">
 
-        <h2 className="section-title">Favorites</h2>
+        <h2 className="section-title">Experience</h2>
 
         <div className="experience-info">
 

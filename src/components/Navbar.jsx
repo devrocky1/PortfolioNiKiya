@@ -14,7 +14,7 @@ function Navbar(){
                 <a href="#about" onClick={() => setMenuOpen(false)}>About</a>
             </li>
             <li>
-                <a href="#experience" onClick={() => setMenuOpen(false)}>Favorites</a>
+                <a href="#experience" onClick={() => setMenuOpen(false)}>Experience</a>
             </li>
             <li>
                 <a href="#projects" onClick={() => setMenuOpen(false)}>Hobbies</a>
