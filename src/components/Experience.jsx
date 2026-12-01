@@ -11,31 +11,33 @@ function Experience(){
             <div className="grid">
 
                 <div className="grid-card">
-                    <i className="fa-solid fa-star"></i>
-                    <span>Foods</span>
-                    <h3>My Comfort Foods</h3>
-                    <p>Takoyaki</p>
+                    <i className="fa-solid fa-code"></i>
+                    <span>Programming</span>
+                    <h3>C++, Java, C#</h3>
+                    <p>word game</p>
+                    <p>clash of cards</p>
+                    <p>simon says</p>
                 </div>
 
                 <div className="grid-card">
-                    <i className="fa-solid fa-house"></i>
-                    <span>Place</span>
-                    <h3>Somewhere Comfortable</h3>
-                    <p>Nature</p>
+                    <i className="fa-solid fa-globe"></i>
+                    <span>Web Development</span>
+                    <h3>HTML, CSS, JavaScript, React</h3>
+                    <p>This Portfolio</p>
                 </div>
 
                 <div className="grid-card">
-                    <i className="fa-solid fa-fill"></i>
-                    <span>Color</span>
-                    <h3>Something Girly</h3>
-                    <p>Pink</p>
+                    <i className="fa-solid fa-microchip"></i>
+                    <span>Hardware</span>
+                    <h3>Arduino and TinkerCAD</h3>
+                    <p>LED circuits and a traffic light</p>
                 </div>
 
                 <div className="grid-card">
-                    <i className="fa-solid fa-music"></i>
-                    <span>Songs</span>
-                    <h3>Music to my Ears</h3>
-                    <p>Old Songs</p>
+                    <i className="fa-solid fa-code-branch"></i>
+                    <span>Tools</span>
+                    <h3>Git, GitHub and Vercel</h3>
+                    <p>Version control and deployment</p>
                 </div>
             </div>
 

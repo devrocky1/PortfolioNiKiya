@@ -15,7 +15,9 @@ function Home(){
                 </div>
 
                 <div className="btn-group">
+                    <a href="/certificates.pdf" target="_blank" rel="noreferrer">
                     <div className="btn">view</div>
+                    </a>
                     <a href="mailto:rokia.gemarino@cvsu.edu.ph">
                     <div className="btn">contact</div>
                     </a>

@@ -80,6 +80,10 @@ li a:hover::before{
     font-size: 2rem;
     display: none;
 }
+.input-box a,
+.btn-group a{
+    color: black;
+}
 section{
     min-height: 100vh;
     padding: 8rem 12%;
@@ -309,7 +313,6 @@ footer ul li a{
     font-size: 300;
     margin-top: 2rem;
 }
-
 @media(max-width:1280px){
     .navigation{
         padding: 1rem 2rem;
@@ -320,16 +323,6 @@ footer ul li a{
     }
     .experience-info{
         flex-direction: column;
-    }
-    .input-box input{
-        padding: 2rem 5rem;
-        font-size: 2.5rem;
-    }
-    .input input::placeholder{
-        font-size: 2.5rem;
-    }
-    .input-box i{
-        font-size: 2.5rem;
     }
 }
 
@@ -347,16 +340,6 @@ footer ul li a{
     .about-container{
         flex-direction: column;
     }
-    .input-box input{
-        padding: 1rem 2rem;
-        font-size: 1.8rem;
-    }
-    .input-box input::placeholder{
-        font-size: 1.5rem;
-    }
-    .input-box i{
-        display: none;
-    }
     .grid{
         grid-template-columns: repeat(1,1fr);
     }
@@ -364,6 +347,7 @@ footer ul li a{
         width: 70vw;
     }
 }
+
 @media(max-width:600px){
     .navigation{
         width: 92%;
@@ -397,7 +381,6 @@ footer ul li a{
         margin-top: 0.5rem;
         padding: 0.5rem;
     }
-
     section{
         padding: 7rem 6% 4rem;
     }
@@ -422,19 +405,58 @@ footer ul li a{
     .projects-card img{
         width: 60vw;
     }
-    .input-box input{
-        padding: 0.5rem 3rem;
-        width: 80%;
-        font-size: 1.5rem;
-    }
-    .input-box input::placeholder{
-        font-size: 1.5rem;
-    }
     footer ul{
         gap: 1rem;
     }
-    .navigation #menu-icon{
+}
+
+
+.input-box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 3rem;
+    width: 100%;
+}
+.input{
+    position: relative;
+    width: 100%;
+    max-width: 700px;
+}
+.input-box input{
+    width: 100%;
+    padding: 1.2rem 1.5rem 1.2rem 4.5rem;
+    font-size: 1.5rem;
+    border-radius: 3rem;
+    border: 2px solid black;
+}
+.input-box input::placeholder{
+    font-size: 1.5rem;
+}
+.input i{
     display: block;
-    cursor: pointer;
+    position: absolute;
+    left: 1.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.8rem;
+}
+.input-box a,
+.btn-group a{
+    color: black;
+}
+
+@media(max-width:600px){
+    .input-box input{
+        padding: 1rem 1rem 1rem 3.5rem;
+        font-size: 1.1rem;
+    }
+    .input-box input::placeholder{
+        font-size: 1.1rem;
+    }
+    .input i{
+        left: 1.2rem;
+        font-size: 1.3rem;
     }
 }
